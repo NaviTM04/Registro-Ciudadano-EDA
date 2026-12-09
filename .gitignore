@@ -1,0 +1,30 @@
+
+# Dependencias de React
+frontend/node_modules/
+frontend/dist/
+
+# Ejecutables y archivos compilados
+*.exe
+*.o
+*.obj
+
+# Datos e índices generados
+datos/*.dat
+datos/*.idx
+datos/*.meta
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Código antiguo de respaldo
+RespaldCodigoAnterior/
